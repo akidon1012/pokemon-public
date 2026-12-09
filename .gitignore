@@ -1,0 +1,8 @@
+node_modules/
+html/
+develop/data/raw/
+develop/icons/svg_copy/
+
+.env
+.env.*
+!.env.example

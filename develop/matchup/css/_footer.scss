@@ -1,0 +1,19 @@
+.footer {
+  padding: 10px 10px 40px;
+  color: #FFF;
+  background: #5c4d47;
+  &-note {
+    font-size: 10px;
+    line-height: 1.4;
+    a {
+      color: #FFF;
+      text-decoration: underline;
+      &:hover {
+        text-decoration: none;
+      }
+    }
+  }
+  &-copyright {
+    font-size: 10px;
+  }
+}
